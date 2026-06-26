@@ -19,7 +19,7 @@ http://localhost:3000
 GET /tasks  
 GET /tasks/:id  
 POST /tasks  
-DELETE /tasks/:id
+DELETE /tasks/:id                                                          
 PATCH /tasks/:id
 
 ## Your Tasks
