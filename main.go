@@ -14,5 +14,10 @@ func main() {
 	app.Post("/tasks", handlers.CreateTask)
 	app.Delete("/tasks/:id", handlers.DeleteTask)
 
+	/*  Add One Improvement
+	Menambahkan endpoint PATCH /tasks/:id
+	*/
+	app.Patch("/tasks/:id", handlers.UpdateTask)
+
 	app.Listen(":3000")
 }
